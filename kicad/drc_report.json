@@ -1,0 +1,1192 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T19:10:24",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "guess_code_v9.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце H1",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 6.0
+                    },
+                    "uuid": "8a7a8fc5-dccf-4ea9-9728-c9d91a95cc1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце H2",
+                    "pos": {
+                        "x": 179.0,
+                        "y": 6.0
+                    },
+                    "uuid": "9bccce3b-f10c-44e0-aa96-3b7e8db4c256"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце H3",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 109.0
+                    },
+                    "uuid": "c1457b6a-333f-41a0-990a-47b949ea1a07"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце H4",
+                    "pos": {
+                        "x": 179.0,
+                        "y": 109.0
+                    },
+                    "uuid": "ce67ccf6-58c9-4b97-aa9e-e7050f52b909"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце J1",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 15.0
+                    },
+                    "uuid": "55e40461-e46f-467b-ac04-daab11916b00"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце SW1",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 30.0
+                    },
+                    "uuid": "a5a4b078-3ba3-40fb-854a-ebc076da9452"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U1",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 24.0
+                    },
+                    "uuid": "a0dcc1b6-f350-49d7-9ff2-4eaabc7febe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U2",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 24.0
+                    },
+                    "uuid": "53cb515f-a371-453f-a7ad-af7104e20391"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U3",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 24.0
+                    },
+                    "uuid": "fd972a25-02f7-458f-a236-7946c34b0c28"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U4",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 24.0
+                    },
+                    "uuid": "30d87e0b-4fd8-4c5b-aaca-de1ec9d63ccb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U8",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 24.0
+                    },
+                    "uuid": "d15c236f-ab8a-40c5-8ea9-c66bb9f69afb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце DS1",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 26.0
+                    },
+                    "uuid": "c9fae405-c7ca-4340-a69e-bf649d89d7c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце SW2",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 58.0
+                    },
+                    "uuid": "22a2c65a-20b2-4fec-b946-a52508e4007e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U5",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 58.0
+                    },
+                    "uuid": "ec88cb45-3764-4dc3-9ad4-71d29227b8d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U6",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 58.0
+                    },
+                    "uuid": "aa85aee6-9b0a-46f8-b0fc-782cf5bd04e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U7",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 58.0
+                    },
+                    "uuid": "47bdfc43-fd34-4c9b-881f-0a2e5c93c1c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U9",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 58.0
+                    },
+                    "uuid": "f7b164b2-3802-4ab9-a9ec-aaacc2895643"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U10",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 58.0
+                    },
+                    "uuid": "08b38253-15b8-4d71-9f27-f3fc10ae44f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D1",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 48.0
+                    },
+                    "uuid": "7bd502dd-ef18-43fb-bb38-e0d4116b6a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D2",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 56.0
+                    },
+                    "uuid": "dd3023a8-9c56-4f7e-8390-4fed13c120d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D3",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 64.0
+                    },
+                    "uuid": "f937b243-01e2-4937-8215-4b2e65bfb187"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце SW3",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 84.0
+                    },
+                    "uuid": "b6f0bd3f-507d-4091-a62d-b182e8b1a3bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце SW4",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 99.0
+                    },
+                    "uuid": "d2b57c8a-4518-4cdf-a660-f0b7e575e482"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C15",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 84.0
+                    },
+                    "uuid": "24f55673-4d6c-490d-8b26-2d7940a1ead8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C16",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 99.0
+                    },
+                    "uuid": "63f84cad-caa4-4bea-a1b3-b241b0e8b2cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U11",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 92.0
+                    },
+                    "uuid": "83359e19-b976-4857-ba0f-55c76001bb01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U12",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 92.0
+                    },
+                    "uuid": "d93b10b7-0e0c-426f-ae89-ca601b7da0c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U13",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 92.0
+                    },
+                    "uuid": "a83bda35-5926-4855-b568-a3310aa89374"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце U14",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 92.0
+                    },
+                    "uuid": "367b59b5-4fde-4718-8758-e761eaa54192"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце Q1",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 92.0
+                    },
+                    "uuid": "ec985024-b1cc-4427-8873-5c5f787252d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D4",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 74.0
+                    },
+                    "uuid": "8394548b-7093-41da-be98-5521df6fb40a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D5",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 81.5
+                    },
+                    "uuid": "8dd49a7b-bb05-42f5-b444-502d4b8fa62e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D6",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 89.0
+                    },
+                    "uuid": "72830951-2ec7-4654-aa97-f57b61f140dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D7",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 96.5
+                    },
+                    "uuid": "97e49709-8fe1-410c-9546-773ad9e22000"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце D8",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 104.0
+                    },
+                    "uuid": "30e91030-2de2-4285-98bf-1b7d3dd57b46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C1",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 12.0
+                    },
+                    "uuid": "96f382d8-78c3-4fef-9016-95a048b52049"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C2",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 12.0
+                    },
+                    "uuid": "e8d2c5e2-6261-4da1-a97b-0d84a92e09e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C3",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 12.0
+                    },
+                    "uuid": "17e08e5c-a0a0-4d99-8a68-6e0872b0fba5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C4",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 12.0
+                    },
+                    "uuid": "ac474686-6d23-4a1b-a513-03ec396c9aaa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C5",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 12.0
+                    },
+                    "uuid": "a77e9a63-508d-4a43-bb2e-f69fd6da089d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C6",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 46.0
+                    },
+                    "uuid": "d6103176-c169-4b53-bfe3-f51f406fa631"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C7",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 46.0
+                    },
+                    "uuid": "870a1155-06e6-4202-8fb5-82989ff40a90"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C8",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 46.0
+                    },
+                    "uuid": "56300d79-de3e-41b0-b031-f7ac7fb27586"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C9",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 46.0
+                    },
+                    "uuid": "4181403c-a2b3-4d47-856a-c2e822560cfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C10",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 46.0
+                    },
+                    "uuid": "75c81f99-3cb6-4bbe-a120-510d4a2abcbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C11",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 80.0
+                    },
+                    "uuid": "6a7c81e6-a502-4b1f-9e08-f229b1a457f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C12",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 80.0
+                    },
+                    "uuid": "6ef087a5-53ed-49dd-a3b7-ea5c5d178cdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C13",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 80.0
+                    },
+                    "uuid": "19a8bf01-c43d-4009-a083-db6c3cec79e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце C14",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 80.0
+                    },
+                    "uuid": "9370dca2-3ec7-4716-bef3-cbb7af7b10e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R1",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 22.0
+                    },
+                    "uuid": "95aa862a-69e9-4f64-9846-e76aca535255"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R2",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 26.5
+                    },
+                    "uuid": "c157bcd2-ca01-4ab1-a228-ef69cf787fd4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R3",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 31.0
+                    },
+                    "uuid": "ce0b7700-d6ca-4abd-9d5a-ce5094c818c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R4",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 35.5
+                    },
+                    "uuid": "1bab6967-186b-404d-8fc6-b2f401a09832"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R5",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 50.0
+                    },
+                    "uuid": "fda369bc-c4ed-4dbb-bdf5-72c94f320f4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R6",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 54.5
+                    },
+                    "uuid": "c74aa43a-fb49-4d31-a223-3977b174e29c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R7",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 59.0
+                    },
+                    "uuid": "bebf9878-3831-4c63-afce-310bff3f5d5a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R8",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 63.5
+                    },
+                    "uuid": "992318b1-f14e-4e7a-bf67-073e2ab4e8a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R9",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 12.0
+                    },
+                    "uuid": "643fc568-206c-4ee9-b5d0-baf1a6ed98b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R10",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 16.5
+                    },
+                    "uuid": "bb252aaf-ddf2-4068-9d55-2c91c6e5a1aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R11",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 21.0
+                    },
+                    "uuid": "ec6ed6ec-fba5-4287-93aa-b8cde51bbc92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R12",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 25.5
+                    },
+                    "uuid": "d0ccc983-3b43-4861-9e19-2f611f556770"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R13",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 30.0
+                    },
+                    "uuid": "60836b6f-e969-4034-9e27-85ce95d92ae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R14",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 34.5
+                    },
+                    "uuid": "f50605a1-15dc-45a0-8019-e9aec172a5ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R15",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 39.0
+                    },
+                    "uuid": "968cba87-3478-46c9-882d-d5879957b171"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R16",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 48.0
+                    },
+                    "uuid": "c1bcb8e8-0e8c-44a3-b292-4048977ed02f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R17",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 56.0
+                    },
+                    "uuid": "e41ac3e4-0850-4773-9a32-156ab7ae1b58"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R18",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 64.0
+                    },
+                    "uuid": "8613478c-b57c-4d03-924b-8b343f825f99"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R19",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 74.0
+                    },
+                    "uuid": "7a53b969-e7e4-46a1-8dc2-3b47053b5bdf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R20",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 79.0
+                    },
+                    "uuid": "c116c7ee-6387-4ae7-9396-70d304af75b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R21",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 89.0
+                    },
+                    "uuid": "270caf36-b6a8-44c1-a293-d1f414816713"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R22",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 94.0
+                    },
+                    "uuid": "742fa626-bfa3-4795-87b1-bd83a8e9ca01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R23",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 80.0
+                    },
+                    "uuid": "5bc16a0c-24b1-4ffa-aefe-cbd53bc3a622"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R24",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 74.0
+                    },
+                    "uuid": "b2764bd1-252f-40a9-9cd4-07dce0287a60"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R25",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 81.5
+                    },
+                    "uuid": "7adb12cf-cf6c-4d05-af51-2e07dad2d4c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R26",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 89.0
+                    },
+                    "uuid": "a64f5f98-2607-4b11-b2e6-3722c11ca4a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R27",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 96.5
+                    },
+                    "uuid": "9e8621e4-0056-43fd-bf5d-703b104fc04a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Поточна конфігурація не містить бібліотеки посадкових місць 'V9'",
+            "items": [
+                {
+                    "description": "Посадкове місце R28",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 104.0
+                    },
+                    "uuid": "a2e72231-dca2-4a72-a00e-83775dd23e19"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

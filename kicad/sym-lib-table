@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "V9")(type "KiCad")(uri "${KIPRJMOD}/V9.kicad_sym")(options "")(descr "Variant 9 local symbols"))
+)
