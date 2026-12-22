@@ -500,6 +500,61 @@
       </elementAttributes>
       <pos x="1000" y="800"/>
     </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Test_Full_Game</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>C  G  CHK RST MATCHES Q_MORE Q_LESS Q_WIN Q5_LOSE REVEAL_C
+# Reset game
+10 0  0   1   X       0      0      0     0       0
+10 0  0   0   X       0      0      0     0       0
+# Move G=7 without CHK -> latches stay 0
+10 7  0   0   X       0      0      0     0       0
+# Attempt 1: C=10(1010), G=7(0111) -> C&gt;G (MORE=1), 1 match (bit 1)
+10 7  1   0   1       1      0      0     0       0
+10 7  0   0   1       1      0      0     0       0
+# Attempt 2: set G=12(1100), then press CHK -> C&lt;G (LESS=1), 2 matches (bits 3,0)
+10 12 0   0   1       1      0      0     0       0
+10 12 1   0   2       0      1      0     0       0
+10 12 0   0   2       0      1      0     0       0
+# Attempt 3: set G=8(1000), then press CHK -> C&gt;G, 3 matches
+10 8  0   0   2       0      1      0     0       0
+10 8  1   0   3       1      0      0     0       0
+10 8  0   0   3       1      0      0     0       0
+# Attempt 4: set G=11(1011), then press CHK -> C&lt;G, 3 matches
+10 11 0   0   3       1      0      0     0       0
+10 11 1   0   3       0      1      0     0       0
+10 11 0   0   3       0      1      0     0       0
+# Attempt 5 (FAIL -> Q5_LOSE=1, REVEAL_C=10!)
+10 0  0   0   3       0      1      0     0       0
+10 0  1   0   2       1      0      0     1       10
+10 0  0   0   2       1      0      0     1       10
+# Attempt 6 with winning code G=10 -> LOCKED! Must remain lost
+10 10 0   0   2       1      0      0     1       10
+10 10 1   0   2       1      0      0     1       10
+10 10 0   0   2       1      0      0     1       10
+# New Game (RST) -> clears all flags
+10 10 0   1   2       0      0      0     0       0
+10 10 0   0   2       0      0      0     0       0
+# Win on Attempt 1: G=10 -> MATCHES=4, Q_WIN=1, Q5_LOSE=0
+10 10 1   0   4       0      0      1     0       0
+10 10 0   0   4       0      0      1     0       0
+# Post-win lockout: try wrong G=0 -> stays Q_WIN=1, MATCHES=4
+10 0  0   0   4       0      0      1     0       0
+10 0  1   0   4       0      0      1     0       0
+10 0  0   0   4       0      0      1     0       0
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="1080" y="100"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>

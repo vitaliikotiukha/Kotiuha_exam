@@ -183,6 +183,30 @@
       </elementAttributes>
       <pos x="520" y="560"/>
     </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Test_Variant9_Formulas</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>Ci Gi CO EQ CHK Q_WIN Q5 mi MORE LESS STEP_CLK LE FAIL_CLK
+0  0  0  0  0   0     0  1  1    0    0        1  0
+0  1  0  0  1   0     0  0  1    0    1        0  1
+1  0  1  0  1   0     0  0  0    1    1        0  1
+1  1  1  1  1   0     0  1  0    0    1        0  0
+0  0  1  0  1   1     0  1  0    1    0        1  0
+1  1  0  0  1   0     1  1  1    0    0        1  0
+1  0  1  1  1   1     1  0  0    0    0        1  0
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="660"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
