@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes><entry><string>Label</string><string>Ci</string></entry></elementAttributes>
+      <pos x="120" y="100"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes><entry><string>Label</string><string>Gi</string></entry></elementAttributes>
+      <pos x="120" y="140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>XOr</elementName>
+      <elementAttributes/>
+      <pos x="180" y="100"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="260" y="120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes><entry><string>Label</string><string>mi</string></entry></elementAttributes>
+      <pos x="340" y="120"/>
+    </visualElement>
+
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes><entry><string>Label</string><string>CO</string></entry></elementAttributes>
+      <pos x="120" y="240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes><entry><string>Label</string><string>EQ</string></entry></elementAttributes>
+      <pos x="120" y="320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="220" y="240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes><entry><string>Label</string><string>MORE</string></entry></elementAttributes>
+      <pos x="340" y="240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="180" y="320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes/>
+      <pos x="260" y="280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes><entry><string>Label</string><string>LESS</string></entry></elementAttributes>
+      <pos x="340" y="300"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire><p1 x="120" y="100"/><p2 x="180" y="100"/></wire>
+    <wire><p1 x="120" y="140"/><p2 x="180" y="140"/></wire>
+    <wire><p1 x="240" y="120"/><p2 x="260" y="120"/></wire>
+    <wire><p1 x="300" y="120"/><p2 x="340" y="120"/></wire>
+    <wire><p1 x="120" y="240"/><p2 x="160" y="240"/></wire>
+    <wire><p1 x="160" y="240"/><p2 x="220" y="240"/></wire>
+    <wire><p1 x="160" y="240"/><p2 x="160" y="280"/></wire>
+    <wire><p1 x="160" y="280"/><p2 x="260" y="280"/></wire>
+    <wire><p1 x="260" y="240"/><p2 x="340" y="240"/></wire>
+    <wire><p1 x="120" y="320"/><p2 x="180" y="320"/></wire>
+    <wire><p1 x="220" y="320"/><p2 x="260" y="320"/></wire>
+    <wire><p1 x="320" y="300"/><p2 x="340" y="300"/></wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
