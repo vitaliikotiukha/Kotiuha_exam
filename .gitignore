@@ -10,3 +10,7 @@ Thumbs.db
 desktop.ini
 *.tmp
 *.bak
+
+# Large local video files (>100 MB, hosted on Google Drive)
+media/*.mp4
+
